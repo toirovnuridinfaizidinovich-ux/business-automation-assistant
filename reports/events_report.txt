@@ -1,0 +1,73 @@
+Отчёт за 2026-04-03
+
+Total leads: 500
+Won leads: 303
+Conversion rate: 60.6%
+
+Total revenue: 79,826,631 RUB
+
+=== Revenue by month (history, won deals) ===
+2025-04: 6,833,490 RUB (27 deals)
+2025-05: 5,486,688 RUB (17 deals)
+2025-06: 8,789,833 RUB (31 deals)
+2025-07: 4,014,012 RUB (17 deals)
+2025-08: 7,551,042 RUB (26 deals)
+2025-09: 3,868,554 RUB (18 deals)
+2025-10: 6,267,856 RUB (23 deals)
+2025-11: 7,247,213 RUB (26 deals)
+2025-12: 3,914,435 RUB (15 deals)
+2026-01: 7,734,536 RUB (31 deals)
+2026-02: 3,916,445 RUB (16 deals)
+2026-03: 4,782,336 RUB (23 deals)
+2026-04: 9,096,890 RUB (31 deals)
+
+=== Предстоящие месяцы (уже проданные события) ===
+2026-05: 323,301 RUB (2 deals)
+
+=== Revenue by channel ===
+word_of_mouth: 24,274,389 RUB
+website: 19,882,063 RUB
+instagram: 18,954,820 RUB
+vk: 16,715,359 RUB
+
+=== Average deal by event type (only won) ===
+concert: 559,208 RUB
+wedding: 307,350 RUB
+corporate: 200,760 RUB
+kids_party: 89,152 RUB
+
+=== Upcoming events (next 7 days) ===
+2026-04-03 | wedding | Moscow | deal=412,791 RUB
+2026-04-03 | corporate | Samara | deal=257,275 RUB
+2026-04-04 | concert | Innopolis | deal=559,324 RUB
+2026-04-06 | kids_party | Samara | deal=96,601 RUB
+2026-04-07 | concert | Samara | deal=522,194 RUB
+2026-04-07 | concert | Moscow | deal=188,692 RUB
+2026-04-08 | wedding | Samara | deal=221,735 RUB
+
+=== Tasks for today (start preparation) ===
+No prep tasks for today.
+
+=== Channel performance (conversion) ===
+instagram: 57.0% (won=73, lost=55)
+vk: 56.5% (won=61, lost=47)
+website: 55.1% (won=75, lost=61)
+word_of_mouth: 73.4% (won=94, lost=34)
+
+=== Problematic channels (conv < 50%) ===
+No problematic channels by this threshold.
+
+=== Best event_type x channel pairs (by conversion) ===
+kids_party + word_of_mouth: 85.2% conv (total leads=27)
+corporate + word_of_mouth: 78.4% conv (total leads=37)
+kids_party + website: 73.5% conv (total leads=34)
+wedding + word_of_mouth: 73.5% conv (total leads=34)
+corporate + vk: 69.7% conv (total leads=33)
+kids_party + instagram: 67.5% conv (total leads=40)
+wedding + instagram: 61.5% conv (total leads=26)
+wedding + website: 59.5% conv (total leads=37)
+corporate + instagram: 59.3% conv (total leads=27)
+concert + word_of_mouth: 56.7% conv (total leads=30)
+
+=== Summary ===
+Текущая общая конверсия по лидам: 60.6%.

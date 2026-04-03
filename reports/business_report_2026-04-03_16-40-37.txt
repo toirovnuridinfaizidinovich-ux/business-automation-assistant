@@ -1,0 +1,19 @@
+Отчёт за 2026-04-03
+
+Total leads: 500
+Won leads: 303
+Conversion rate: 60.6%
+
+Total revenue: 79,826,631 RUB
+
+=== Revenue by channel ===
+word_of_mouth: 24,274,389 RUB
+website: 19,882,063 RUB
+instagram: 18,954,820 RUB
+vk: 16,715,359 RUB
+
+=== Average deal by event type (only won) ===
+concert: 559,208 RUB
+wedding: 307,350 RUB
+corporate: 200,760 RUB
+kids_party: 89,152 RUB
